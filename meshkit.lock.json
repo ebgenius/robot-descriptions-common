@@ -1,0 +1,141 @@
+{
+  "meshes": {
+    "gripper/inspire_description/meshes/EG2-4C2/baselink.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.04500000178813934,
+          0.012751000002026558,
+          0.09700000286102295
+        ],
+        "aabb_min": [
+          -0.04500000178813934,
+          -0.012751000002026558,
+          0.0
+        ],
+        "area": 0.026910128675744167,
+        "centroid": [
+          -2.60190159074865e-05,
+          1.963295830925258e-05,
+          0.053634443329778056
+        ],
+        "digest": "a7a75567391c7719cc4280ac0d58d911b49732918299feed7c79c4bf4fc4ee93",
+        "triangles": 18138
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.8885153021738112,
+        10.73142609533138,
+        18.4327758030317
+      ],
+      "normals": "smoothed",
+      "sha256": "4fbac09110a89b77f67f9140cd9a388d23d8d235be60e21b05f9d21afc3ae311",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/EG2-4C2/baselink.obj",
+      "source_sha256": "cda42312da9664cb6d081079b23205e8419fe09fa5c9378edb3b46330eff9382"
+    },
+    "gripper/inspire_description/meshes/EG2-4C2/inner_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.026014000177383423,
+          0.017999999225139618,
+          0.03933800011873245
+        ],
+        "aabb_min": [
+          -0.0037430000957101583,
+          0.0,
+          -0.0037479999009519815
+        ],
+        "area": 0.0026430138808393954,
+        "centroid": [
+          0.009906836765589018,
+          0.009000440466305546,
+          0.015811356773553092
+        ],
+        "digest": "b1eae65fa53d4c88ae27ce5f02bb910eead2124ea8d7f996083b98759ae5ab25",
+        "triangles": 596
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.7114052148347574,
+        10.0359400994793,
+        14.993473601734472
+      ],
+      "normals": "smoothed",
+      "sha256": "7dfd6d05ab0f864a5cc58d037f2711ca931f680479776815f9e9e9026f92634e",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/EG2-4C2/inner_link.obj",
+      "source_sha256": "dd5245be19918d4269652f2faa025f76d6b56c57f82b839151a46fcd72aec006"
+    },
+    "gripper/inspire_description/meshes/EG2-4C2/outer_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.026014000177383423,
+          0.017999999225139618,
+          0.03933800011873245
+        ],
+        "aabb_min": [
+          -0.0037430000957101583,
+          0.0,
+          -0.0037479999009519815
+        ],
+        "area": 0.0022947139896668683,
+        "centroid": [
+          0.010128212150893576,
+          0.009000507403778668,
+          0.016164578338704775
+        ],
+        "digest": "455177241a412fd8f3a809f6f04b4d40b5d4113dde369a6a60cc82102fa00e99",
+        "triangles": 604
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.7969537253832817,
+        12.837446704039289,
+        14.996639891213311
+      ],
+      "normals": "smoothed",
+      "sha256": "6b05187df87af89cadb85c29cbbe5e6489b69560684e7835e4f19505a4f65a9b",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/EG2-4C2/outer_link.obj",
+      "source_sha256": "71653718ead0120306733d7d8834f010618423e3cb352e069c2e7d2d45d71e1a"
+    },
+    "gripper/inspire_description/meshes/EG2-4C2/pad.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01769999973475933,
+          0.014999999664723873,
+          0.02850000001490116
+        ],
+        "aabb_min": [
+          -0.0034829999785870314,
+          -0.003000000026077032,
+          -0.004999999888241291
+        ],
+        "area": 0.002598525596426637,
+        "centroid": [
+          0.0112868616228392,
+          0.006000004874891052,
+          0.009985743524028376
+        ],
+        "digest": "46a657063b3e25b5ca699b43bb578f083389a8f5305ee68b0e572e1c4c3251b6",
+        "triangles": 1048
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.7357907491212498,
+        14.945167198257622,
+        26.54738688556199
+      ],
+      "normals": "smoothed",
+      "sha256": "69f5efa1b6dca3dbe5d8428d433a258f74b7850076d9b6793db1620208285b33",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/EG2-4C2/pad.obj",
+      "source_sha256": "59cedbe2e28c87a6a12ff6090f12ca9bb377382d493c50b1b988ad7fc51df742"
+    }
+  },
+  "schema": 2
+}
