@@ -8,6 +8,20 @@
     <xacro:include filename="$(find dh_description)/xacro/PGC_140_50.xacro"/>
     <!-- default: 使用PGC_140_50配置 (不带M) -->
     <xacro:PGC_140_50 name="" pad="default"/>
+    <!-- Where the tool mounts: its rear face, z towards the fingers, to lay on a robot's flange (tool0) -->
+    <link name="tool_mount"/>
+    <joint name="tool_mount_joint" type="fixed">
+      <origin xyz="0 0 0.005" rpy="0 0 0"/>
+      <parent link="tool_mount"/>
+      <child link="gripper_base"/>
+    </joint>
+    <!-- Where these fingers end: eef is 16.5 mm past them -->
+    <link name="tool_tcp"/>
+    <joint name="tool_tcp_joint" type="fixed">
+      <origin xyz="0 0 0.1335" rpy="0 0 0"/>
+      <parent link="gripper_base"/>
+      <child link="tool_tcp"/>
+    </joint>
   </xacro:if>
 
   <xacro:if value="${'$(arg type)' == 'PGC_140_50-dexforce'}">

@@ -6,6 +6,13 @@
     <xacro:if value="${'$(arg type)' == 'epgi180'}">
         <xacro:include filename="$(find eincinx_description)/xacro/EPGI180-v2.xacro"/>
         <xacro:EPGI180-v2 name="" use_flange="true" pad="default"/>
+        <!-- eef, turned so the jaws move along y -->
+        <link name="tool_tcp"/>
+        <joint name="tool_tcp_joint" type="fixed">
+          <origin xyz="0 0 0" rpy="0 0 1.5707963267948966"/>
+          <parent link="eef"/>
+          <child link="tool_tcp"/>
+        </joint>
     </xacro:if>
 
     <xacro:if value="${'$(arg type)' == 'epgi180-bare'}">

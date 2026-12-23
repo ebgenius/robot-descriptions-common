@@ -7,6 +7,20 @@
     <xacro:if value="${'$(arg type)' == 'RG75'}">
         <xacro:include filename="$(find jodell_description)/xacro/RG75-300.xacro"/>
         <xacro:RG75-300 name="" use_flange="false" pad="none"/>
+        <!-- Where the tool mounts: its rear face, z towards the fingers, to lay on a robot's flange (tool0) -->
+        <link name="tool_mount"/>
+        <joint name="tool_mount_joint" type="fixed">
+          <origin xyz="0 0 -0.0063" rpy="0 0 0"/>
+          <parent link="tool_mount"/>
+          <child link="gripper_base"/>
+        </joint>
+        <!-- Where the fingers end -->
+        <link name="tool_tcp"/>
+        <joint name="tool_tcp_joint" type="fixed">
+          <origin xyz="0 0 0.1718" rpy="0 0 0"/>
+          <parent link="gripper_base"/>
+          <child link="tool_tcp"/>
+        </joint>
     </xacro:if>
 
     <xacro:if value="${'$(arg type)' == 'RG75-leapmotor'}">

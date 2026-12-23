@@ -1,5 +1,549 @@
 {
   "meshes": {
+    "dexhands/oymotion_description/meshes/rohand_gen2/base.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.00032500000088475645,
+          0.041593998670578,
+          0.020659999921917915
+        ],
+        "aabb_min": [
+          -0.12578900158405304,
+          -0.04034300148487091,
+          -0.03441299870610237
+        ],
+        "area": 0.07803373102673035,
+        "centroid": [
+          -0.060851782784905724,
+          0.0014817281389796837,
+          -0.000726198541160931
+        ],
+        "digest": "a904c79f6923d5b6d39c042929b7db430984cf8839463775b03360ce029cb85a",
+        "triangles": 95346
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.260585715298218,
+        12.785079355652046,
+        19.348541730179562
+      ],
+      "normals": "smoothed",
+      "sha256": "564b7193963d80cf44c6ffb0103f9db482e92b4071aeb870cf6c3f197899f5d7",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/base.obj",
+      "source_sha256": "f3343e750405682cea73819b5dd46258aa48460e580f9a0b61b8514d478666e3"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/index_connecting.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0022929999977350235,
+          -0.0003000000142492354,
+          0.002300000051036477
+        ],
+        "aabb_min": [
+          -0.033622998744249344,
+          -0.008500000461935997,
+          -0.016491999849677086
+        ],
+        "area": 0.0006621353164579614,
+        "centroid": [
+          -0.01517686073224597,
+          -0.004400001078577508,
+          -0.007669744633155283
+        ],
+        "digest": "f4f7c3a89a5429dddf7a85a1622684ecc99c094ab54de4550756f6a734b47c2e",
+        "triangles": 752
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0,
+        11.635729460940809,
+        14.98132687347694
+      ],
+      "normals": "smoothed",
+      "sha256": "ba549fa813066e34a3b3752ff864f834272644d4111ed35c25859d83029d589f",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/index_connecting.obj",
+      "source_sha256": "780d1db68e5391b0010c68f5427e6fe6f01895b4078f1c37f84ae31951a9e00f"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/index_distal.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.004501999821513891,
+          0.0,
+          0.006142000202089548
+        ],
+        "aabb_min": [
+          -0.049265000969171524,
+          -0.014700000174343586,
+          -0.016891999170184135
+        ],
+        "area": 0.00733330248727845,
+        "centroid": [
+          -0.0217173733026066,
+          -0.007128859442876476,
+          -0.004066660000362788
+        ],
+        "digest": "8c6e026e5b9a2a99935795fb23b5e8e9de8f005cfd164b259aa03a06e5cc3153",
+        "triangles": 34556
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.102115230950915,
+        13.326779827616802,
+        22.26010219677601
+      ],
+      "normals": "smoothed",
+      "sha256": "75dcc43a9a3b5e52c0f3232df56dd2f77b1e249fa8f3cc14d09449d574a92718",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/index_distal.obj",
+      "source_sha256": "23e3f623b2161538a88c132d4737e34d23300f5a81d40b55eb9766c15a46c44f"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/index_proximal.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0024949999060481787,
+          0.0007300000288523734,
+          0.008740999735891819
+        ],
+        "aabb_min": [
+          -0.038947999477386475,
+          -0.014929999597370625,
+          -0.013256999664008617
+        ],
+        "area": 0.0030099050952340643,
+        "centroid": [
+          -0.01863940870173597,
+          -0.007099860481559102,
+          -0.001888061064595032
+        ],
+        "digest": "23fa405f75ad071b6628f589204ed0b71093b37e6c29a12e6d8e47407455ccc5",
+        "triangles": 9612
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.692070479905669,
+        12.379669077991593,
+        18.820383494847437
+      ],
+      "normals": "smoothed",
+      "sha256": "efd8ab95a0e07625d416a56ec54c437c3c4c39538e215722490894e9fe9631a9",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/index_proximal.obj",
+      "source_sha256": "60727052e5dcd99c824a83c29c527c18fea4af934d3055679eaf5a99e03805e6"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/index_slider.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0,
+          0.0035000001080334187,
+          0.0035000001080334187
+        ],
+        "aabb_min": [
+          -0.03200000151991844,
+          -0.0035000001080334187,
+          -0.0035000001080334187
+        ],
+        "area": 0.0011539541871975994,
+        "centroid": [
+          -0.014329707170967971,
+          -8.188264927490352e-07,
+          2.597873593300846e-06
+        ],
+        "digest": "0a245675b1c07e984fea05ea0a640eb07a90c41010b64ed49785e18242771a09",
+        "triangles": 2300
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.524669640048846,
+        8.449588784485389,
+        16.501456564945975
+      ],
+      "normals": "smoothed",
+      "sha256": "2d85abd9f90a64982e1d20da461c94cd2b862d83ed133294c5dbdb5fffc40970",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/index_slider.obj",
+      "source_sha256": "47f9dcede9784c69227b121275e17f8ef203e3793d42240198dc2854671f56db"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/index_slider_abpart.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0019970000721514225,
+          0.00190100003965199,
+          0.002495999913662672
+        ],
+        "aabb_min": [
+          -0.021508999168872833,
+          -0.00889899954199791,
+          -0.0038900000508874655
+        ],
+        "area": 0.0007087189683386932,
+        "centroid": [
+          -0.009923326828806216,
+          -0.003498526135853191,
+          -0.0004569899855213923
+        ],
+        "digest": "949973a80edf07879b93abb567325e07d611d405ff416df7e9d6b760a9605afa",
+        "triangles": 3900
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.8752954050189365,
+        10.407590170935066,
+        18.90690664483301
+      ],
+      "normals": "smoothed",
+      "sha256": "81fe9c5f624f1ce73d8e44b63bebf60b2cc6716a3617c9d397f6a45e8aea6369",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/index_slider_abpart.obj",
+      "source_sha256": "a53aa09e214b63bef9e22f7d83d7bc5c0dd95b845c4124ace2d8b15461337bcd"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/little_connecting.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0022670000325888395,
+          -0.0003000000142492354,
+          0.00228599994443357
+        ],
+        "aabb_min": [
+          -0.02969300001859665,
+          -0.008500000461935997,
+          -0.01706000044941902
+        ],
+        "area": 0.0005923463542625903,
+        "centroid": [
+          -0.013496650367775902,
+          -0.004400000892200474,
+          -0.007239816942203128
+        ],
+        "digest": "122ef3b2c725311a71d81029931db2eb9e995201ebce608fffec274e6a8a85f2",
+        "triangles": 640
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0,
+        11.829210701951633,
+        14.994176261128715
+      ],
+      "normals": "smoothed",
+      "sha256": "312dff967335855c5cfa7ca9fe5bf7109442a42c6a63a23d3f4620a2375e5f15",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/little_connecting.obj",
+      "source_sha256": "533bc33a39408a271ddfa2820891381dfc486e9d0e7b6ef086cb8dc76e6196a3"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/little_distal.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.004267000127583742,
+          0.0,
+          0.005264999810606241
+        ],
+        "aabb_min": [
+          -0.033525001257658005,
+          -0.014700000174343586,
+          -0.016739999875426292
+        ],
+        "area": 0.004786225073980223,
+        "centroid": [
+          -0.01444240323983825,
+          -0.007133921932090709,
+          -0.005132591049588022
+        ],
+        "digest": "f1b88bb0324fa2d97839afe46e2e3ffa1d11c11fe8390644e322dcbfc4fe2742",
+        "triangles": 26662
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.697928191931126,
+        12.778144500866965,
+        19.33171183325851
+      ],
+      "normals": "smoothed",
+      "sha256": "b2b3356178be59b77ab985025cacfb8b2490e32fb31cb0c64c337098eb66da5f",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/little_distal.obj",
+      "source_sha256": "f1069b7633318bfa9d19481701c3b1059a6ff0797208dab9ab138775a4e0f2cc"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/little_proximal.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.002498999936506152,
+          0.0008689999813213944,
+          0.008662999607622623
+        ],
+        "aabb_min": [
+          -0.03529699891805649,
+          -0.01506900042295456,
+          -0.013682999648153782
+        ],
+        "area": 0.002728267943402263,
+        "centroid": [
+          -0.016863185750239547,
+          -0.007100516175248924,
+          -0.0021157230825768437
+        ],
+        "digest": "7cfc5dcf351468d75038cb5133b95e0b87d4fb6d32bdab073f2a566a8b608fc9",
+        "triangles": 9580
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.380970611558983,
+        12.500899586094254,
+        17.044220176499376
+      ],
+      "normals": "smoothed",
+      "sha256": "5ef44976de1dde2919736bfe97e74b236965ddc06b535c39f1ddb7d15a39a311",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/little_proximal.obj",
+      "source_sha256": "fdcdb34ddd3d3853097df6445ea0c3ada3f796aa71b9b84629ecbf46d1a1c3a6"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/middle_connecting.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0022909999825060368,
+          -0.0003000000142492354,
+          0.0022960000205785036
+        ],
+        "aabb_min": [
+          -0.039413999766111374,
+          -0.008500000461935997,
+          -0.016474999487400055
+        ],
+        "area": 0.0007167482724472551,
+        "centroid": [
+          -0.017937317466161336,
+          -0.004400001252889586,
+          -0.007816122498326115
+        ],
+        "digest": "ebfd08e57b99cce390332e48d6adc1e8c853fade575084d81c47582f8ed249b5",
+        "triangles": 640
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0,
+        10.841610274497778,
+        14.967031731035549
+      ],
+      "normals": "smoothed",
+      "sha256": "e6293974f1b305fc5cf9eda827a749bf79c0f0196c765f8ea123471407fe3101",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/middle_connecting.obj",
+      "source_sha256": "a3b67158c834c55c73a9e7a4467aed60f85f35b5eb3e07fbca6d0c7d4e1a2321"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/middle_proximal.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0024969999212771654,
+          0.0008399999933317304,
+          0.009298999793827534
+        ],
+        "aabb_min": [
+          -0.044036999344825745,
+          -0.015039999969303608,
+          -0.013953999616205692
+        ],
+        "area": 0.0036863240071422663,
+        "centroid": [
+          -0.02093031443101455,
+          -0.007100028154155889,
+          -0.002266813233314806
+        ],
+        "digest": "faab7b7f44e5582f56a26ece0b839738a5616dcfb846c7d4d13d347aa4f9db98",
+        "triangles": 10218
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.367099672879648,
+        11.991937835615241,
+        18.336731328971645
+      ],
+      "normals": "smoothed",
+      "sha256": "7d7be5c119a59e56d0958aa01d5e1a63b92619fceb1d3b94cdb35b60feeb8172",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/middle_proximal.obj",
+      "source_sha256": "f3c153fee6e871a98df7ff699669d1882e4b9cc7204e3605059fee3dc3d5b10f"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/thumb_connecting.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.011056999675929546,
+          0.0027000000700354576,
+          0.0
+        ],
+        "aabb_min": [
+          -0.002698000054806471,
+          -0.007991000078618526,
+          -0.00860000029206276
+        ],
+        "area": 0.0006422488626861413,
+        "centroid": [
+          0.002937760144328906,
+          -0.002050743786710523,
+          -0.004087120621817102
+        ],
+        "digest": "293e27e4fb7a821264cc3d68dcecc3a015b7b90ce873a0f1ebc384baa04f49ec",
+        "triangles": 2764
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.5795609376579796,
+        7.487894528157045,
+        10.473992837653114
+      ],
+      "normals": "smoothed",
+      "sha256": "3b23b34d50bc663f60b7a691d97437a9d083b2383fbafa849df9aad9f185913a",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/thumb_connecting.obj",
+      "source_sha256": "9e27b67c9783631194913c36aaa904a89e047fcd06cd252f9a2b2555a1fb6cba"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/thumb_distal.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01143299974501133,
+          0.023127000778913498,
+          0.01636499911546707
+        ],
+        "aabb_min": [
+          -0.01525299996137619,
+          -0.002954999916255474,
+          -0.0024649999104440212
+        ],
+        "area": 0.005402513878298631,
+        "centroid": [
+          -0.0032431573423891344,
+          0.010626482242990818,
+          0.007030857170549611
+        ],
+        "digest": "e3602b3979e09bd1dcec9d930667a379182443c13e3429670857d4f972ea6424",
+        "triangles": 35100
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.7059142016951565,
+        13.526066440073333,
+        21.296604784238514
+      ],
+      "normals": "smoothed",
+      "sha256": "e5d060f32edd85ccbd7ac6f723326667375f60beb3b6fec83a9d9b1eff365d99",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/thumb_distal.obj",
+      "source_sha256": "11972bed5ce1943ae183abb7d6ef37b0f703d559172ae466f334f16f21a911f3"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/thumb_proximal.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01182399969547987,
+          0.03351999819278717,
+          0.019449999555945396
+        ],
+        "aabb_min": [
+          -0.04996800050139427,
+          -0.013032999821007252,
+          -0.001550000044517219
+        ],
+        "area": 0.009221221869567156,
+        "centroid": [
+          -0.018832687936968285,
+          0.011568925374363928,
+          0.008944248855460461
+        ],
+        "digest": "a3ec85eabec61fe4152defa72a0e15da1d483b955edc52d594c36a35294dff33",
+        "triangles": 13047
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.768098828382479,
+        12.328858099275747,
+        17.79759470687137
+      ],
+      "normals": "smoothed",
+      "sha256": "a2884dbf101c84104b919f6d54dca9afd6d4a015ee3114bef8539e0189cd981c",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/thumb_proximal.obj",
+      "source_sha256": "5205232e032d47e3f42c08309af3eeabd42050552c286ecb91c3193c04ba9fd9"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/thumb_root.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0,
+          0.02375599928200245,
+          0.007664000149816275
+        ],
+        "aabb_min": [
+          -0.03888799995183945,
+          -0.007695999927818775,
+          -0.011220999993383884
+        ],
+        "area": 0.0024702942975376,
+        "centroid": [
+          -0.020564097713978925,
+          0.006738803808174818,
+          -0.0015638720236984334
+        ],
+        "digest": "91c85dbb915b4149db442590ee5c68b5e54981f927426bca578461df54735514",
+        "triangles": 1592
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.185419664781842,
+        12.82417803945868,
+        14.995601262416274
+      ],
+      "normals": "smoothed",
+      "sha256": "1e3db6ad41b908723bef860ac9943a69c7f399f5f6d8109bba2f892b3d104051",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/thumb_root.obj",
+      "source_sha256": "07ae9fdd7909da9bc365df6874ce19325eeaf6b7eae7eb4c389b7b07ec8b0645"
+    },
+    "dexhands/oymotion_description/meshes/rohand_gen2/thumb_slider.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03585699945688248,
+          0.00547999981790781,
+          0.007883000187575817
+        ],
+        "aabb_min": [
+          -0.0010000000474974513,
+          -0.002828999888151884,
+          -0.008004999719560146
+        ],
+        "area": 0.0017183395823839943,
+        "centroid": [
+          0.010832757109205384,
+          0.0011542895578845736,
+          -4.779461296330302e-05
+        ],
+        "digest": "f6a55dd50812b1d8e10ed67a0ce4554b2dbe3b04188679aebed9c8f19b8d96f5",
+        "triangles": 4470
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.6106769991926915,
+        10.20434437894062,
+        14.990208709243499
+      ],
+      "normals": "smoothed",
+      "sha256": "9081aeb9e2bb974e13b00c9c87148abf54567ee213659c00f5e6838eec0b85e7",
+      "smooth_angle": 30.0,
+      "source": "dexhands/oymotion_description/meshes/rohand_gen2/thumb_slider.obj",
+      "source_sha256": "781e3ac140901705bfeec945f9a40c07552b03c26b072eff0be2d1ac8d2c965a"
+    },
     "gripper/inspire_description/meshes/EG2-4C2/baselink.glb": {
       "geometry": {
         "aabb_max": [
@@ -135,6 +679,788 @@
       "smooth_angle": 30.0,
       "source": "gripper/inspire_description/meshes/EG2-4C2/pad.obj",
       "source_sha256": "59cedbe2e28c87a6a12ff6090f12ca9bb377382d493c50b1b988ad7fc51df742"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/index_force_sensor_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.005689071957021952,
+          0.007399286609143019,
+          0.0004565010603982955
+        ],
+        "aabb_min": [
+          -0.005683766677975655,
+          -0.007259464357048273,
+          -0.0012307994766160846
+        ],
+        "area": 0.0003949425949251047,
+        "centroid": [
+          3.3477093361327785e-06,
+          9.283227247744053e-05,
+          -0.0005399680909366291
+        ],
+        "digest": "9fa5e5ea6ed20fef711576310347a6d3b47af5a12ea40f3951628fc04d89db7f",
+        "triangles": 7180
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.701359423972284,
+        13.613060859454327,
+        17.4486170129982
+      ],
+      "normals": "smoothed",
+      "sha256": "16aeff381fa07388079434fac5fdee9feed29d9d58017c865a45b1d65f1cbc6e",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/index_force_sensor_1.STL",
+      "source_sha256": "3d018762fd881339547ec0d5c7db485e1c658c5990bfc9cb5f672b925132d4ee"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/index_force_sensor_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.005601965822279453,
+          0.007833781652152538,
+          0.00040926458314061165
+        ],
+        "aabb_min": [
+          -0.005610403139144182,
+          -0.007741542533040047,
+          -0.001520562102086842
+        ],
+        "area": 0.00041767648830819766,
+        "centroid": [
+          -1.9807681386182443e-06,
+          0.00010732506645701641,
+          -0.0007013615462661935
+        ],
+        "digest": "a4797b09b5de00af58f0e0aecf4ea5bd3566046f3f9df15ff7864d63cf909dff",
+        "triangles": 7420
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        8.777886384512787,
+        13.48232099805896,
+        18.889802302397264
+      ],
+      "normals": "smoothed",
+      "sha256": "36b03a31ce4408d06d1c49c7e63ea01417ee2e0ac74828da25095042f18a42ea",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/index_force_sensor_2.STL",
+      "source_sha256": "51d8fe89c0cac9b27e02b6bc376ad563662e61b6d9848e72c11ff4754693dcc7"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/index_force_sensor_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0030687020625919104,
+          0.0018219888443127275,
+          0.0006086581852287054
+        ],
+        "aabb_min": [
+          -0.003100811969488859,
+          -0.0023054673802107573,
+          -0.002825765637680888
+        ],
+        "area": 0.00010262566763387699,
+        "centroid": [
+          -2.6567649205253912e-05,
+          -0.00037693420721146017,
+          -0.0013533623720107329
+        ],
+        "digest": "598a9b5604dafe362e48d5356837dcdac68e1de99788be9626c1ccc91c05bbd5",
+        "triangles": 1744
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.083706075746708,
+        11.459392928219046,
+        14.876953426330074
+      ],
+      "normals": "smoothed",
+      "sha256": "0bd35cacf314f91b419ee4b1c233ffccf3af5c185fa133aa788b23897b82bd9d",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/index_force_sensor_3.STL",
+      "source_sha256": "ce1c602107bbf676f3ed6e6cc7db7a0470dab2c86b7869ef9af6339a518e641a"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/middle_force_sensor_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.005435156635940075,
+          0.007209871429949999,
+          0.0004565010603982955
+        ],
+        "aabb_min": [
+          -0.005434845574200153,
+          -0.007070002146065235,
+          -0.0012307994766160846
+        ],
+        "area": 0.00039494258992454066,
+        "centroid": [
+          3.159812863385584e-08,
+          9.28925876250325e-05,
+          -0.0005399680863552582
+        ],
+        "digest": "9820c15233a057ea9a394196e8e3d783ece48b3e14e36a9a38e32a440b8a3248",
+        "triangles": 7180
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.7010158822123,
+        13.613428807891394,
+        17.447410173407192
+      ],
+      "normals": "smoothed",
+      "sha256": "505ec318a269d8058cb7fa8f1993b4d422bfacf6454e332f9d9e60a3ff24b352",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/middle_force_sensor_1.STL",
+      "source_sha256": "51ee2498f8850dc6db01fc9131d26073b37fb5e71d8dc2e7608b58a3b5cc2354"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/middle_force_sensor_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.005397330038249493,
+          0.007733623031526804,
+          0.00039098909473977983
+        ],
+        "aabb_min": [
+          -0.0053976476192474365,
+          -0.00763338478282094,
+          -0.0015195260057225823
+        ],
+        "area": 0.0004264088692357518,
+        "centroid": [
+          -2.6439617355320786e-07,
+          4.4485963140940664e-05,
+          -0.0007027270328955561
+        ],
+        "digest": "aca34d95ad9e156e244202e83406a7a47f7e8a24fe7ff16f21f475c70d37ec3e",
+        "triangles": 6538
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        8.655069364731666,
+        14.500336475976598,
+        21.97302123616593
+      ],
+      "normals": "smoothed",
+      "sha256": "322d39dbe4308cd1ecebf2705c928aec3d36019e9f4651024a9332369841d5c0",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/middle_force_sensor_2.STL",
+      "source_sha256": "44887e8882464cf3dd199969b871dfac55953e5786518e7449a483ad65d43fa2"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/middle_force_sensor_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0030001637060195208,
+          0.0016753606032580137,
+          0.0005924153956584632
+        ],
+        "aabb_min": [
+          -0.002999835414811969,
+          -0.0022248835302889347,
+          -0.002713532652705908
+        ],
+        "area": 0.00010138847314002806,
+        "centroid": [
+          7.368894184967843e-08,
+          -0.00039472960115732663,
+          -0.0012936853277554468
+        ],
+        "digest": "65ce42842751019889c4130c844f276b7bcb1d0fe73e2563f9958e2660b62272",
+        "triangles": 1606
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.675895125036574,
+        12.224885132747529,
+        15.643087288183876
+      ],
+      "normals": "smoothed",
+      "sha256": "fa77671aa86cff84b040de6c1906e4f522f13dc8e14ab9bb24ba9df9ed8edf22",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/middle_force_sensor_3.STL",
+      "source_sha256": "05c624cc2bf56794f4b7d72d5bf18ac57aef79e070c9f95d363bc857ddfaeafa"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/palm_force_sensor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.025076190009713173,
+          0.01566520519554615,
+          0.00042401437531225383
+        ],
+        "aabb_min": [
+          -0.024913769215345383,
+          -0.014408382587134838,
+          -0.001554718241095543
+        ],
+        "area": 0.0034879879814349313,
+        "centroid": [
+          0.00012341526194953575,
+          0.0007553770626152589,
+          -0.0006472880258558007
+        ],
+        "digest": "22387bde5f4bb07f77f359e4b174b6d490cb527ce1b52919b6aadce3dad2a220",
+        "triangles": 31688
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        9.716798419711004,
+        13.944764785772668,
+        20.30047077350088
+      ],
+      "normals": "smoothed",
+      "sha256": "cdb30991de29f58efea7cff9ea293ced1492aeeb46873e5bcafea3232494b3e7",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/palm_force_sensor.STL",
+      "source_sha256": "17efd06f3d3b2d37974358e7e326a692d2ec4ed5fb5860579878c707edc313e7"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/pinky_force_sensor_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.006159769371151924,
+          0.007749559357762337,
+          0.0004565010603982955
+        ],
+        "aabb_min": [
+          -0.006174418143928051,
+          -0.007610403932631016,
+          -0.0012307994766160846
+        ],
+        "area": 0.0003949425847658833,
+        "centroid": [
+          -9.898473938251414e-06,
+          9.236371147984719e-05,
+          -0.0005399680761335097
+        ],
+        "digest": "7737e183b7b41013fe9a43e5f088060198dad36f14be0ee93c335a60208434f3",
+        "triangles": 7180
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.702167681639338,
+        13.613136806490148,
+        17.448225004838346
+      ],
+      "normals": "smoothed",
+      "sha256": "209336652a855302fd67b0c06caeaf8a6dadc431759163d67fcb940ad34fc952",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/pinky_force_sensor_1.STL",
+      "source_sha256": "8aa1a7ff03831f404bff637183b634c4f6ceefd8c8c7aecc100235306991e165"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/pinky_force_sensor_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.006214917171746492,
+          0.00828272569924593,
+          0.00039316373295150697
+        ],
+        "aabb_min": [
+          -0.006217379122972488,
+          -0.008187081664800644,
+          -0.0016249653417617083
+        ],
+        "area": 0.00043242501265268376,
+        "centroid": [
+          6.088326698495305e-06,
+          -1.1227294514200431e-05,
+          -0.0007528781160964419
+        ],
+        "digest": "c70f77a1174493077094da928d5d7a4474105b05ed316dfa4ec9caa188ba01d1",
+        "triangles": 7940
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        8.140043663904567,
+        13.747220365455565,
+        19.785687895107998
+      ],
+      "normals": "smoothed",
+      "sha256": "0dad1ef100730fb241ab01c2be169a4db76a49cb2231120bdf4b9bb00fd95ee6",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/pinky_force_sensor_2.STL",
+      "source_sha256": "547787ef2652ac8542a7c10887804aa6c89f8df99507e9b1aa49cdfd0d9630da"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/pinky_force_sensor_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.003283180296421051,
+          0.0020079014357179403,
+          0.0006662712548859417
+        ],
+        "aabb_min": [
+          -0.0031900787726044655,
+          -0.00264934403821826,
+          -0.002464302582666278
+        ],
+        "area": 9.68998122053482e-05,
+        "centroid": [
+          6.799675203517018e-05,
+          -0.00046550040503583884,
+          -0.001140614991265363
+        ],
+        "digest": "77eabbe0587738f1acdb5c396e62c3002e5a65160ff6c8504e26b3be9e9c7bd8",
+        "triangles": 1634
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.182507980845582,
+        11.962783742904536,
+        14.642222146887898
+      ],
+      "normals": "smoothed",
+      "sha256": "aae63566670f733d60d40b4167f78b87b39e8be1eade9b064d9ebe486410b392",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/pinky_force_sensor_3.STL",
+      "source_sha256": "d9f3bbee9a8503a640a48b4dc6b41626a36399e817212f2721f8b75c2eb3b9b3"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/ring_force_sensor_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.00580583093687892,
+          0.007490485440939665,
+          0.0004565010603982955
+        ],
+        "aabb_min": [
+          -0.005813011433929205,
+          -0.00735074607655406,
+          -0.0012307994766160846
+        ],
+        "area": 0.00039494258999271865,
+        "centroid": [
+          -4.941184155040376e-06,
+          9.276110126623001e-05,
+          -0.0005399680857625549
+        ],
+        "digest": "6704da4ff7b7f35fea7e10db600979c1cbc32aa62ac03be267d6b9fbe7bfe5cf",
+        "triangles": 7180
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.702151157655126,
+        13.613383517292675,
+        17.448632519107235
+      ],
+      "normals": "smoothed",
+      "sha256": "fe26aaa533ee1b176e6ba395be9d99958f877ec8448350240f028bd1f3207cc1",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/ring_force_sensor_1.STL",
+      "source_sha256": "23f4476d3376312f269c0dedc201cf7d0f984a00361845e77d4e5bddc62c7c5f"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/ring_force_sensor_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.005733988247811794,
+          0.007925461046397686,
+          0.00040926458314061165
+        ],
+        "aabb_min": [
+          -0.00575091689825058,
+          -0.00783439539372921,
+          -0.001520562102086842
+        ],
+        "area": 0.0004176764835127709,
+        "centroid": [
+          -1.1922956207457943e-05,
+          0.00010667906382132083,
+          -0.0007013615393813859
+        ],
+        "digest": "7c62b50f4ba25b0627e36c26b8c2d627530b8d153f46b59d8fce01579dbea2f9",
+        "triangles": 7420
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        8.779150178122258,
+        13.482375728413588,
+        18.88916560911015
+      ],
+      "normals": "smoothed",
+      "sha256": "a9c534c1c28fa649ce19601ccf4f5210189a0d28b8e0cd4d8a22f7834ccfd8f5",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/ring_force_sensor_2.STL",
+      "source_sha256": "2785844f93f2a0daf8cd5040e0b9d9bf6914b2fcb11da03f07673d86bcbecaaa"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/ring_force_sensor_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0031362222507596016,
+          0.0018873992376029491,
+          0.0006086581852287054
+        ],
+        "aabb_min": [
+          -0.0031131787691265345,
+          -0.0023713838309049606,
+          -0.002825765637680888
+        ],
+        "area": 0.00010262566691991126,
+        "centroid": [
+          1.644072653693001e-05,
+          -0.0003775115261378179,
+          -0.001353362369959241
+        ],
+        "digest": "4c2c5d62f42e521cbfbc631ee0527e004cea94e95c675a62e1efabb8042d0140",
+        "triangles": 1744
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.083362264530967,
+        11.456796328981472,
+        14.875889227328289
+      ],
+      "normals": "smoothed",
+      "sha256": "7d6b054f6927428b15efebe87c3051305a5c4818c2cc8c3e849b58ac1de1769e",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/ring_force_sensor_3.STL",
+      "source_sha256": "4c5867e907b315e5d63b46761a22ce1073b4a54a9d70986ec97b080addb43735"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/thumb_force_sensor_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.005846509709954262,
+          0.007900191470980644,
+          0.0004864950315095484
+        ],
+        "aabb_min": [
+          -0.005823496729135513,
+          -0.007879823446273804,
+          -0.002419251948595047
+        ],
+        "area": 0.0005194320136963775,
+        "centroid": [
+          1.6110057891863842e-05,
+          1.3494387204982097e-05,
+          -0.0010462490437903246
+        ],
+        "digest": "fb37501ad738b4c1b2ce7b6dc6f7da11d5334f5752bfc136aa6d33911e9a021a",
+        "triangles": 7196
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.904824609594726,
+        13.528241222005834,
+        16.957802513206563
+      ],
+      "normals": "smoothed",
+      "sha256": "1c2267516e9e7aee4e3832937cfdc0c50f44cf55195558e34d0ce9b233e554cc",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/thumb_force_sensor_1.STL",
+      "source_sha256": "b1d437529cd7630ca7ee2cff7a778fb6b72c9c0eeee1528cc9514e9ce8a071e1"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/thumb_force_sensor_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.003162228036671877,
+          0.003172576194629073,
+          0.00032972305780276656
+        ],
+        "aabb_min": [
+          -0.003118043066933751,
+          -0.0030740213114768267,
+          -0.002280526328831911
+        ],
+        "area": 0.00014039366533582717,
+        "centroid": [
+          2.5527721241200543e-05,
+          3.550719384077519e-05,
+          -0.0010595472578850723
+        ],
+        "digest": "c5f1e640004b1f4552c61e1d3715836eb6fb29c64c16a308d04da0161edba426",
+        "triangles": 2532
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.260170877927332,
+        12.513015189461612,
+        15.864730421751743
+      ],
+      "normals": "smoothed",
+      "sha256": "1f222c7fd505e87023c3b8587f7f7ee9d273224f190624eca52fc7fc27135ddd",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/thumb_force_sensor_2.STL",
+      "source_sha256": "fb2202e0dd46048869fd1d3300780846db55f8ef3f1ce945a9f507b1c9d49e62"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/thumb_force_sensor_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0052594686858356,
+          0.007590012159198523,
+          0.00046357602695934474
+        ],
+        "aabb_min": [
+          -0.005278457421809435,
+          -0.007651781663298607,
+          -0.0016596433706581593
+        ],
+        "area": 0.00041878574181943636,
+        "centroid": [
+          -1.1890518248966685e-05,
+          -0.00011650465055254278,
+          -0.0007766338031586455
+        ],
+        "digest": "5dd6271724d579371f716f3982e5ecdb9e89705dd7a680acd08fb6c6c030a93d",
+        "triangles": 5886
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        8.060434385136926,
+        13.437428348517994,
+        19.22180833321802
+      ],
+      "normals": "smoothed",
+      "sha256": "b65107afd66efdca39406d125e68eb68fc0e211265cea47b2223960a949dc0eb",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/thumb_force_sensor_3.STL",
+      "source_sha256": "57c898b18208acbbc564c8250242b2b615a09076e894f9ebc7641ae539538f30"
+    },
+    "gripper/inspire_description/meshes/RH56E2/sensors/thumb_force_sensor_4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0029987713787704706,
+          0.0021411331836134195,
+          0.0004301685548853129
+        ],
+        "aabb_min": [
+          -0.0030012361239641905,
+          -0.0017489062156528234,
+          -0.0020889216102659702
+        ],
+        "area": 8.870416530852217e-05,
+        "centroid": [
+          -1.1044115782167346e-06,
+          0.0002975925084964829,
+          -0.0010083092393961966
+        ],
+        "digest": "6610b1036d00cfad56fb691cc53b76643055b8e03ed0f2ebddabb30d31fc6ba6",
+        "triangles": 1290
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.271086029421424,
+        11.152176495108028,
+        12.543409701834618
+      ],
+      "normals": "smoothed",
+      "sha256": "f5d5011ba1990b15755360c5f114740b6a48f1bf34a0ef12e15d9cf6e33c99d2",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56E2/sensors/thumb_force_sensor_4.STL",
+      "source_sha256": "077fcbca5d0e6306110f5b98a446a55ea24bb551867005f39cef73fccadfffc9"
+    },
+    "gripper/inspire_description/meshes/RH56F2/sensors/index_force_sensor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.008022298105061054,
+          0.011823343113064766,
+          0.00030086521292105317
+        ],
+        "aabb_min": [
+          -0.0067537459544837475,
+          -0.011883081868290901,
+          -0.00823063775897026
+        ],
+        "area": 0.0008415376554526284,
+        "centroid": [
+          0.0002609859324925091,
+          -0.0008177425553916391,
+          -0.003901631545546363
+        ],
+        "digest": "aecd5c714c2ddc20fc006a2a5bbfed4e933d5b64a32f1ff2d72ebdd60a4c66fc",
+        "triangles": 11638
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.203848406518487,
+        11.332515993089373,
+        14.878071828390164
+      ],
+      "normals": "smoothed",
+      "sha256": "0124671d0411a8b76526fbe2d47bf79e41bbedffc9c936853ee522f969e54321",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56F2/sensors/index_force_sensor.STL",
+      "source_sha256": "f02370302d1828a45bfc1d9ba252ffe48a80f4f4d5fb24c606511e65e0637892"
+    },
+    "gripper/inspire_description/meshes/RH56F2/sensors/middle_force_sensor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.007463433779776096,
+          0.011784642934799194,
+          0.000300760060781613
+        ],
+        "aabb_min": [
+          -0.006692143157124519,
+          -0.011748246848583221,
+          -0.008068926632404327
+        ],
+        "area": 0.0008359153675501775,
+        "centroid": [
+          0.00020692788343461749,
+          -0.0008334422916265302,
+          -0.003859810341118262
+        ],
+        "digest": "5eebc07289f2fd5c4423bb6ebd06a85e2ecb738de298cf7a270a4e663a1817e9",
+        "triangles": 11846
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.451791231693047,
+        11.25199284373632,
+        14.876253092374359
+      ],
+      "normals": "smoothed",
+      "sha256": "87dd0e72510bf9b9e2db7e57d274b2f9db129a51e79d89e242b5116342ecf6e5",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56F2/sensors/middle_force_sensor.STL",
+      "source_sha256": "7aa16d25de3a90ab698e91d6d0c5f3032cb0f006498617892ebe4f332f1bc403"
+    },
+    "gripper/inspire_description/meshes/RH56F2/sensors/palm_force_sensor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0318593829870224,
+          0.012723791413009167,
+          0.0004933317541144788
+        ],
+        "aabb_min": [
+          -0.02917240373790264,
+          -0.015313192270696163,
+          -0.003212792333215475
+        ],
+        "area": 0.0038250699474121127,
+        "centroid": [
+          0.0013466999437618521,
+          -0.0015779908587667938,
+          -0.0018122746090399023
+        ],
+        "digest": "f5a22a226aa449fc6712178ca399814a9e92a536169e414db497a29fa9c8abef",
+        "triangles": 58374
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        10.207758095124792,
+        12.841133772544103,
+        17.38415905863737
+      ],
+      "normals": "smoothed",
+      "sha256": "2a8c859df998240fb719d060fb59fa5acc9611879af9163af4aa03a69f4f7c4f",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56F2/sensors/palm_force_sensor.STL",
+      "source_sha256": "ee438f95ea561f4ccaf37962a6df6ac36931d976c3674b2121bccad2e5b7d3c4"
+    },
+    "gripper/inspire_description/meshes/RH56F2/sensors/pinky_force_sensor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.007389903999865055,
+          0.011812896467745304,
+          0.00030111370142549276
+        ],
+        "aabb_min": [
+          -0.007514266762882471,
+          -0.011988798156380653,
+          -0.008299892768263817
+        ],
+        "area": 0.0008462809196779801,
+        "centroid": [
+          0.00012889749055144958,
+          -0.0008341452961282839,
+          -0.00393904160629384
+        ],
+        "digest": "ef005a5963c1c223998937fcd19dd59f6e239168a81332aefa919b84f5e79937",
+        "triangles": 11868
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.0499574382624495,
+        11.348172351731215,
+        15.165884889147568
+      ],
+      "normals": "smoothed",
+      "sha256": "08e26e519e786b746e28b94e0a68cdf65e762f3eabf16a6a644a8a9092fd32ef",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56F2/sensors/pinky_force_sensor.STL",
+      "source_sha256": "a975b33aaa19e44b3b5abd4e19b2345d754c0d42da0fc608be5d507aba3ff14e"
+    },
+    "gripper/inspire_description/meshes/RH56F2/sensors/ring_force_sensor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.007285762578248978,
+          0.011779597960412502,
+          0.00030092665110714734
+        ],
+        "aabb_min": [
+          -0.0070071741938591,
+          -0.011826259084045887,
+          -0.008230576291680336
+        ],
+        "area": 0.0008415376545671414,
+        "centroid": [
+          0.00016528660897615374,
+          -0.000842338983476692,
+          -0.0039015701125089284
+        ],
+        "digest": "405cc44f44f309d4d84dd4c20ed35c515644ea927842a4ef231d637b488685eb",
+        "triangles": 11638
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.203740168157738,
+        11.332420423603347,
+        14.877727328692513
+      ],
+      "normals": "smoothed",
+      "sha256": "92f83471f39da8bf7191d8c6a983782281b50e98d15c8c0b13133566369612ce",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56F2/sensors/ring_force_sensor.STL",
+      "source_sha256": "d605249c978613ccd70f499ec49a8e91b34044be2b05c887de84ca25aafa39e1"
+    },
+    "gripper/inspire_description/meshes/RH56F2/sensors/thumb_force_sensor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.012171399779617786,
+          0.0070266323164105415,
+          0.00010135032789548859
+        ],
+        "aabb_min": [
+          -0.010799158364534378,
+          -0.007026588544249535,
+          -0.0068725598976016045
+        ],
+        "area": 0.0008707198260832151,
+        "centroid": [
+          -0.0001560585156688524,
+          1.0770480426126852e-06,
+          -0.0042455444976039775
+        ],
+        "digest": "ed39797fcea887a79566b482edcdf73606f0332170cb13afe5982b97cacad945",
+        "triangles": 11998
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.55094077478946,
+        11.230396123957274,
+        14.575977358678461
+      ],
+      "normals": "smoothed",
+      "sha256": "ca84e02ff8888908f16e851b84b79e9cd0932b1a202960cca7cba7b7a71d5e8e",
+      "smooth_angle": 30.0,
+      "source": "gripper/inspire_description/meshes/RH56F2/sensors/thumb_force_sensor.STL",
+      "source_sha256": "56f40ae7cb30afa79f8b36dbe34af226ec554d2abbdefb3a6cd3c9c5153c18ec"
     }
   },
   "schema": 2

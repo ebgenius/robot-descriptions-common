@@ -7,5 +7,14 @@
 
 	<xacro:include filename="$(find wuji_description)/xacro/hand2.xacro"/>
 	<xacro:WujiHand2 name="" direction="$(arg direction)" use_mount="$(arg use_mount)"/>
+	<xacro:if value="$(arg use_mount)">
+		<!-- Where the tool mounts: its rear face, z towards the fingers, to lay on a robot's flange (tool0) -->
+		<link name="tool_mount"/>
+		<joint name="tool_mount_joint" type="fixed">
+			<origin xyz="0 0 0" rpy="3.141592653589793 0 0"/>
+			<parent link="tool_mount"/>
+			<child link="mount"/>
+		</joint>
+	</xacro:if>
 
 </robot>
