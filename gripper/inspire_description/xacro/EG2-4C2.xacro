@@ -17,7 +17,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/baselink.obj"/>
+          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/baselink.glb"/>
         </geometry>
       </visual>
       <collision>
@@ -41,7 +41,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/outer_link.obj"/>
+          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/outer_link.glb"/>
         </geometry>
       </visual>
       <collision>
@@ -73,7 +73,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/inner_link.obj"/>
+          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/inner_link.glb"/>
         </geometry>
       </visual>
       <collision>
@@ -106,7 +106,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/inner_link.obj" scale="-1 1 1"/>
+          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/inner_link.glb" scale="-1 1 1"/>
         </geometry>
       </visual>
       <collision>
@@ -139,7 +139,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/outer_link.obj" scale="-1 1 1"/>
+          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/outer_link.glb" scale="-1 1 1"/>
         </geometry>
       </visual>
       <collision>
@@ -172,7 +172,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/pad.obj"/>
+          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/pad.glb"/>
         </geometry>
       </visual>
       <collision>
@@ -205,7 +205,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/pad.obj" scale="-1 1 1"/>
+          <mesh filename="file://$(find inspire_description)/meshes/EG2-4C2/pad.glb" scale="-1 1 1"/>
         </geometry>
       </visual>
       <collision>
