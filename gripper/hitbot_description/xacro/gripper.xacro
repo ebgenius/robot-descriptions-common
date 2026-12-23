@@ -7,5 +7,19 @@
   <xacro:if value="${'$(arg type)' == 'Z-EFG-100'}">
     <xacro:include filename="$(find hitbot_description)/xacro/Z-EFG-100.xacro"/>
     <xacro:Gripper name="" collider_type="$(arg collider)"/>
+    <!-- Where the tool mounts: its rear face, z towards the fingers, to lay on a robot's flange (tool0) -->
+    <link name="tool_mount"/>
+    <joint name="tool_mount_joint" type="fixed">
+      <origin xyz="0 0 0" rpy="0 -1.5707963267948966 0"/>
+      <parent link="tool_mount"/>
+      <child link="gripper_base"/>
+    </joint>
+    <!-- gripper_tcp_link, turned so z points out of the gripper -->
+    <link name="tool_tcp"/>
+    <joint name="tool_tcp_joint" type="fixed">
+      <origin xyz="0 0 0" rpy="0 1.5707963267948966 0"/>
+      <parent link="gripper_tcp_link"/>
+      <child link="tool_tcp"/>
+    </joint>
   </xacro:if>
 </robot>

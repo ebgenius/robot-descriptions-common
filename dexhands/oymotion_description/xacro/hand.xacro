@@ -8,6 +8,13 @@
 		<xacro:include filename="$(find oymotion_description)/xacro/rohand_gen2.xacro"/>
 		<!-- 创建手部 (direction=1 为左手, direction=-1 为右手) -->
 		<xacro:RoHandGen2 name="" direction="$(arg direction)"/>
+		<!-- Where the tool mounts: its rear face, z towards the fingers, to lay on a robot's flange (tool0) -->
+		<link name="tool_mount"/>
+		<joint name="tool_mount_joint" type="fixed">
+			<origin xyz="0 0 0" rpy="0 1.5707963267948966 0"/>
+			<parent link="tool_mount"/>
+			<child link="hand_base"/>
+		</joint>
 	</xacro:if>
 
 </robot>

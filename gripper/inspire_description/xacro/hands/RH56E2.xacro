@@ -71,7 +71,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/palm_force_sensor.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/palm_force_sensor.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -199,7 +199,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/thumb_force_sensor_2.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/thumb_force_sensor_2.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -269,7 +269,7 @@
       <visual>
 
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/thumb_force_sensor_3.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/thumb_force_sensor_3.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -302,7 +302,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/thumb_force_sensor_4.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/thumb_force_sensor_4.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -335,7 +335,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/thumb_force_sensor_1.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/thumb_force_sensor_1.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -437,7 +437,7 @@
       <visual>
 
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/index_force_sensor_2.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/index_force_sensor_2.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -471,7 +471,7 @@
       <visual>
 
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/index_force_sensor_3.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/index_force_sensor_3.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -505,7 +505,7 @@
       <visual>
 
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/index_force_sensor_1.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/index_force_sensor_1.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -610,7 +610,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/middle_force_sensor_2.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/middle_force_sensor_2.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -643,7 +643,7 @@
       </inertial>
       <visual>
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/middle_force_sensor_3.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/middle_force_sensor_3.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -676,7 +676,7 @@
       <visual>
 
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/middle_force_sensor_1.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/middle_force_sensor_1.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -776,7 +776,7 @@
       <visual>
 
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/ring_force_sensor_2.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/ring_force_sensor_2.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -810,7 +810,7 @@
       <visual>
 
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/ring_force_sensor_3.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/ring_force_sensor_3.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -844,7 +844,7 @@
       <visual>
 
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/ring_force_sensor_1.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/ring_force_sensor_1.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -943,7 +943,7 @@
       <visual>
 
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/pinky_force_sensor_2.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/pinky_force_sensor_2.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -977,7 +977,7 @@
       <visual>
 
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/pinky_force_sensor_3.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/pinky_force_sensor_3.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />
@@ -1011,7 +1011,7 @@
       <visual>
 
         <geometry>
-          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/pinky_force_sensor_1.STL" scale="1 ${dir} 1" />
+          <mesh filename="file://$(find inspire_description)/meshes/RH56E2/sensors/pinky_force_sensor_1.glb" scale="1 ${dir} 1" />
         </geometry>
         <material name="">
           <color rgba="0.411764705882353 0.411764705882353 0.411764705882353 1" />

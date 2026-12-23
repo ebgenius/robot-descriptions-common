@@ -12,6 +12,13 @@
 	<xacro:if value="${'$(arg type)' == 'Revo1'}">
 		<xacro:include filename="$(find brainco_description)/xacro/revo1.xacro"/>
 		<xacro:BrainCoHand name="" direction="$(arg direction)"/>
+		<!-- Where the tool mounts: its rear face, z towards the fingers, to lay on a robot's flange (tool0) -->
+		<link name="tool_mount"/>
+		<joint name="tool_mount_joint" type="fixed">
+			<origin xyz="0 0 0" rpy="1.5707963267948966 0 0"/>
+			<parent link="tool_mount"/>
+			<child link="hand_base"/>
+		</joint>
 	</xacro:if>
 
 </robot>

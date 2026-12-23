@@ -23,7 +23,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/base.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/base.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 			<collision>
@@ -51,12 +51,12 @@
 			<visual>
 				<origin rpy="${direction*-0.07854} 0 0"/>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider.obj"/>
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider.glb"/>
 				</geometry>
 			</visual>
 		</link>
 
-		<joint name="${prefix}if_slider_link" type="prismatic">
+		<joint name="${prefix}if_slider_joint" type="prismatic">
 			<origin xyz="-0.074388 ${direction*0.026652} -0.009751" rpy="0 0 ${direction*-0.083036}"/>
 			<parent link="${prefix}hand_base"/>
 			<child link="${prefix}if_slider_link"/>
@@ -79,12 +79,12 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider_abpart.obj"/>
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider_abpart.glb"/>
 				</geometry>
 			</visual>
 		</link>
 
-		<joint name="${prefix}if_slider_abpart_link" type="fixed">
+		<joint name="${prefix}if_slider_abpart_joint" type="fixed">
 			<origin xyz="-0.029 0.0034859 ${direction*-0.00030434}" rpy="${direction*-0.087248} -0.0072243 0.0006319"/>
 			<parent link="${prefix}if_slider_link"/>
 			<child link="${prefix}if_slider_abpart_link"/>
@@ -105,7 +105,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_proximal.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_proximal.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -140,7 +140,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_distal.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_distal.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -152,7 +152,7 @@
 			</collision>
 		</link>
 
-		<joint name="${prefix}if_distal_link" type="revolute">
+		<joint name="${prefix}if_distal_joint" type="revolute">
 			<origin xyz="-0.035842 0 -0.0023622"/>
 			<parent link="${prefix}if_proximal_link"/>
 			<child link="${prefix}if_distal_link"/>
@@ -175,13 +175,13 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_connecting.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_connecting.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 		</link>
 
-		<joint name="${prefix}if_connecting_link" type="revolute">
+		<joint name="${prefix}if_connecting_joint" type="revolute">
 			<origin xyz="-0.11999 ${direction*0.035982} 0.0028163"
 							rpy="${direction*-0.087248} -0.0072243 ${direction*-0.082404}"/>
 			<parent link="${prefix}hand_base"/>
@@ -208,12 +208,12 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider.obj"/>
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider.glb"/>
 				</geometry>
 			</visual>
 		</link>
 
-		<joint name="${prefix}mf_slider_link" type="prismatic">
+		<joint name="${prefix}mf_slider_joint" type="prismatic">
 			<origin xyz="-0.076966 ${direction*0.010074} -0.0054828" rpy="0 -4.7445E-05 ${direction*-0.013233}"/>
 			<parent link="${prefix}hand_base"/>
 			<child link="${prefix}mf_slider_link"/>
@@ -236,12 +236,12 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider_abpart.obj"/>
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider_abpart.glb"/>
 				</geometry>
 			</visual>
 		</link>
 
-		<joint name="${prefix}mf_slider_abpart_link" type="fixed">
+		<joint name="${prefix}mf_slider_abpart_joint" type="fixed">
 			<origin xyz="-0.029 0.0034992 0" rpy="${direction*-5.1711E-05} 4.6769E-05 0"/>
 			<parent link="${prefix}mf_slider_link"/>
 			<child link="${prefix}mf_slider_abpart_link"/>
@@ -263,7 +263,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/middle_proximal.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/middle_proximal.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -297,7 +297,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_distal.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_distal.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -309,7 +309,7 @@
 			</collision>
 		</link>
 
-		<joint name="${prefix}mf_distal_link" type="revolute">
+		<joint name="${prefix}mf_distal_joint" type="revolute">
 			<origin xyz="-0.040918 0 -0.0027058"/>
 			<parent link="${prefix}mf_proximal_link"/>
 			<child link="${prefix}mf_distal_link"/>
@@ -332,13 +332,13 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/middle_connecting.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/middle_connecting.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 		</link>
 
-		<joint name="${prefix}mf_connecting_link" type="revolute">
+		<joint name="${prefix}mf_connecting_joint" type="revolute">
 			<origin xyz="-0.12312 ${direction*0.015086} 0.0075148" rpy="${direction*-5.1083E-05} 0 ${direction*-0.013233}"/>
 			<parent link="${prefix}hand_base"/>
 			<child link="${prefix}mf_connecting_link"/>
@@ -364,12 +364,12 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider.obj"/>
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider.glb"/>
 				</geometry>
 			</visual>
 		</link>
 
-		<joint name="${prefix}rf_slider_link" type="prismatic">
+		<joint name="${prefix}rf_slider_joint" type="prismatic">
 			<origin xyz="-0.074491 ${direction*-0.0072514} -0.0062279" rpy="0 -9.51E-05 ${direction*0.056583}"/>
 			<parent link="${prefix}hand_base"/>
 			<child link="${prefix}rf_slider_link"/>
@@ -392,12 +392,12 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider_abpart.obj"/>
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider_abpart.glb"/>
 				</geometry>
 			</visual>
 		</link>
 
-		<joint name="${prefix}rf_slider_abpart_link" type="fixed">
+		<joint name="${prefix}rf_slider_abpart_joint" type="fixed">
 			<origin xyz="-0.029 0.0034992 0" rpy="${direction*-7.4035E-05} 9.9598E-05 0"/>
 			<parent link="${prefix}rf_slider_link"/>
 			<child link="${prefix}rf_slider_abpart_link"/>
@@ -418,7 +418,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_proximal.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_proximal.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -452,7 +452,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_distal.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_distal.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -464,7 +464,7 @@
 			</collision>
 		</link>
 
-		<joint name="${prefix}rf_distal_link" type="revolute">
+		<joint name="${prefix}rf_distal_joint" type="revolute">
 			<origin xyz="-0.035824 0 -0.0026256"/>
 			<parent link="${prefix}rf_proximal_link"/>
 			<child link="${prefix}rf_distal_link"/>
@@ -487,12 +487,12 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_connecting.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_connecting.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 		</link>
 
-		<joint name="${prefix}rf_connecting_link" type="revolute">
+		<joint name="${prefix}rf_connecting_joint" type="revolute">
 			<origin xyz="-0.12089 ${direction*-0.0054721} 0.0067674" rpy="${direction*-7.9422E-05} 0 ${direction*0.056583}"/>
 			<parent link="${prefix}hand_base"/>
 			<child link="${prefix}rf_connecting_link"/>
@@ -519,12 +519,12 @@
 			<visual>
 				<origin rpy="${direction*0.07854} 0 0"/>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider.obj"/>
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider.glb"/>
 				</geometry>
 			</visual>
 		</link>
 
-		<joint name="${prefix}lf_slider_link" type="prismatic">
+		<joint name="${prefix}lf_slider_joint" type="prismatic">
 			<origin xyz="-0.070738 ${direction*-0.024172} -0.0087474" rpy="-1.1295E-05 -9.4916E-05 ${direction*0.11844}"/>
 			<parent link="${prefix}hand_base"/>
 			<child link="${prefix}lf_slider_link"/>
@@ -547,12 +547,12 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider_abpart.obj"/>
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/index_slider_abpart.glb"/>
 				</geometry>
 			</visual>
 		</link>
 
-		<joint name="${prefix}lf_slider_abpart_link" type="fixed">
+		<joint name="${prefix}lf_slider_abpart_joint" type="fixed">
 			<origin xyz="-0.029 0.0034858 ${direction*0.00030556}"
 							rpy="${direction*0.087277} -0.010237 ${direction*-0.0008957}"/>
 			<parent link="${prefix}lf_slider_link"/>
@@ -574,7 +574,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/little_proximal.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/little_proximal.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -609,7 +609,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/little_distal.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/little_distal.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -621,7 +621,7 @@
 			</collision>
 		</link>
 
-		<joint name="${prefix}lf_distal_link" type="revolute">
+		<joint name="${prefix}lf_distal_joint" type="revolute">
 			<origin xyz="-0.03178 0 -0.0031085"/>
 			<parent link="${prefix}lf_proximal_link"/>
 			<child link="${prefix}lf_distal_link"/>
@@ -644,12 +644,12 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/little_connecting.obj" scale="1 ${direction} 1"/>
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/little_connecting.glb" scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
 		</link>
 
-		<joint name="${prefix}lf_connecting_link" type="revolute">
+		<joint name="${prefix}lf_connecting_joint" type="revolute">
 			<origin xyz="-0.11722 ${direction*-0.02643} 0.0045821"
 							rpy="${direction*0.087265} -0.010332 ${direction*0.11755}"/>
 			<parent link="${prefix}hand_base"/>
@@ -676,7 +676,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/thumb_root.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/thumb_root.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -711,7 +711,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/thumb_proximal.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/thumb_proximal.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -746,7 +746,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/thumb_slider.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/thumb_slider.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -758,7 +758,7 @@
 			</collision>
 		</link>
 
-		<joint name="${prefix}th_slider_link" type="prismatic">
+		<joint name="${prefix}th_slider_joint" type="prismatic">
 			<origin xyz="-0.0038117 ${direction*0.0056317} 0.00895"
 							rpy="0 0 ${direction*2.4643}"/>
 			<parent link="${prefix}th_proximal_link"/>
@@ -781,7 +781,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/thumb_connecting.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/thumb_connecting.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -793,7 +793,7 @@
 			</collision>
 		</link>
 
-		<joint name="${prefix}th_connecting_link" type="revolute">
+		<joint name="${prefix}th_connecting_joint" type="revolute">
 			<origin xyz="0.0333 0.0003242 0.00399"
 							rpy="0 0 ${direction * 0.67687} "/>
 			<parent link="${prefix}th_slider_link"/>
@@ -817,7 +817,7 @@
 			</inertial>
 			<visual>
 				<geometry>
-					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/thumb_distal.obj"
+					<mesh filename="file://$(find oymotion_description)/meshes/rohand_gen2/thumb_distal.glb"
 								scale="1 ${direction} 1"/>
 				</geometry>
 			</visual>
@@ -829,7 +829,7 @@
 			</collision>
 		</link>
 
-		<joint name="${prefix}th_distal_link" type="revolute">
+		<joint name="${prefix}th_distal_joint" type="revolute">
 			<origin xyz="-0.046968 ${direction * 0.023498 }  0.002 "/>
 			<parent link="${prefix}th_proximal_link"/>
 			<child link="${prefix}th_distal_link"/>
